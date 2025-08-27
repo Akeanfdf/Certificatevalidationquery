@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>在线证书验真系统</title>
+    <!-- 引入Bootstrap和其他必要的CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+    <style>
+        body.gray-bg {
+            background-color: #f3f3f4;
+            margin-top: 52px;
+        }
+        .ibox {
+            clear: both;
+            margin-bottom: 25px;
+            margin-top: 0;
+            padding: 0;
+        }
+        .ibox-content {
+            background-color: #ffffff;
+            color: inherit;
+            padding: 15px 20px 20px 20px;
+            border-color: #e7eaec;
+            border-image: none;
+            border-style: solid solid none;
+            border-width: 1px 0;
+        }
+        .table {
+            width: 100%;
+            max-width: 100%;
+            margin-bottom: 20px;
+        }
+        .table-bordered {
+            border: 1px solid #ddd;
+        }
+        .table-bordered > tbody > tr > td,
+        .table-bordered > tbody > tr > th,
+        .table-bordered > tfoot > tr > td,
+        .table-bordered > tfoot > tr > th,
+        .table-bordered > thead > tr > td,
+        .table-bordered > thead > tr > th {
+            border: 1px solid #ddd;
+        }
+        .pole-datacard .pole-group {
+            background-color: #f5f5f5;
+            text-align: left;
+            font-weight: normal;
+            color: #676A6C;
+            font-size: 13px;
+        }
+        .pole-datacard .pole-title {
+            background-color: #f9f9f9;
+            text-align: left;
+            font-weight: normal;
+            width: 25%;
+            color: #676A6C;
+            font-size: 13px;
+        }
+        .pole-datacard .pole-data {
+            text-align: left;
+            width: 75%;
+            color: #676A6C;
+            font-size: 13px;
+        }
+        .navbar-brand img {
+            max-height: 30px;
+            margin-right: 10px;
+            vertical-align: middle;
+            background-color: #5696ff;
+        }
+        .navbar-brand {
+            color: white !important;
+        }
+        /* 让整个导航栏背景变成蓝色 */
+        #Navigation1.navbar {
+            background-color: #5696ff !important;
+            border-color: #5696ff !important;
+        }
+    </style>
+</head>
+<body class="gray-bg pn-page" data-liner-extension-version="7.17.2" style="margin-top: 52px;">
+    <div id="pn-loading" class="pn-loading nowrap" style="display: none;">
+        <div class="pn-loading-body"></div>
+    </div>
+    <!--[if lte IE 8]>
+    <![endif]-->
+    <div id="Panel2" class="pn-component ibox col-md-12 col-sm-12 col-xs-12" pn-type="Panel" style="text-align: left; display: block;">
+        <div class="ibox-title" style="display: none;">
+            <h5>Panel2</h5>
+        <div class="ibox-tools"><a class="collapse-link" style="display: none;"><i class="fa fa-chevron-up"></i></a><a class="dropdown-toggle" data-toggle="dropdown" href="#" style="display: none;"><i class="fa fa-wrench"></i></a><ul class="dropdown-menu dropdown-setup"></ul><a class="close-link" style="display: none;"><i class="fa fa-times"></i></a></div></div>
+        <div class="ibox-content panel-body pn-container" style="cursor: default;"><div id="Navigation1" class="pn-component navbar navbar-default white-bg navbar-big navbar-fixed-top" role="navigation" pn-type="Navigation">
+            <div class="container-fluid">
+               <div class="navbar-header" >
+                  <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-collapse-Navigation1">
+                     <span class="sr-only"></span>
+                     <span class="icon-bar"></span>
+                     <span class="icon-bar"></span>
+                     <span class="icon-bar"></span>
+                  </button>
+                  <div class="navbar-brand" style="font-size: 15px">在线证书验真系统</div>
+               </div>
+                <div class="collapse navbar-collapse" id="navbar-collapse-Navigation1">
+                    <ul class="nav navbar-nav pole-navbar-left"></ul>
+                    <ul class="nav navbar-nav navbar-right pole-navbar-right"></ul>
+                </div>
+            </div>
+        </div><div id="Heading2" class="pn-component col-md-12 col-sm-12 col-xs-12" pn-type="Heading" style="text-align: center;">
+            <h4></h4>
+        </div></div>
+        <div class="ibox-footer" style="display: none;">footer</div>
+    </div><div id="Heading1" class="pn-component col-md-12 col-sm-12 col-xs-12" pn-type="Heading" style="text-align: center;">
+        <h5>请校对证书上的信息是否与以下内容一致</h5>
+    </div><div id="DataCard1" class="pn-component  col-md-12 col-sm-12 col-xs-12" pn-type="DataCard">
+        <table class="table pole-datacard table-bordered"><tbody><tr><td class="col-xs-12 pole-group" colspan="2"><i class="fa fa-bars"></i></td></tr><tr><td class="col-xs-3 pole-title">证书编号:<br> Certificate No.</td><td class="col-xs-9 pole-data">060618250618057</td></tr><tr><td class="col-xs-3 pole-title">证书单位: <br>Client.</td><td class="col-xs-9 pole-data">中冶（上海）钢结构科技有限公司</td></tr><tr><td class="col-xs-3 pole-title">仪器名称:<br>Description.</td><td class="col-xs-9 pole-data">红外线测温仪</td></tr><tr><td class="col-xs-3 pole-title">型号规格:<br> Model/Type.</td><td class="col-xs-9 pole-data">UT306C</td></tr><tr><td class="col-xs-3 pole-title">出厂编号:<br>Serial No.</td><td class="col-xs-9 pole-data">C250069642</td></tr><tr><td class="col-xs-3 pole-title">管理编号:<br>Asset No.</td><td class="col-xs-9 pole-data">/</td></tr><tr><td class="col-xs-3 pole-title">校准日期:<br> Cal.Date.</td><td class="col-xs-9 pole-data">2025-06-18</td></tr></tbody></table>
+    </div>
+
+    <!-- Mainly scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@2.1.1/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/js/bootstrap.min.js"></script>
+    <!-- 移除layer.js，因为CDN被阻止 -->
+      <!-- Sweet alert -->
+      <script src="https://cdn.jsdelivr.net/npm/sweetalert@1.1.3/dist/sweetalert.min.js"></script>
+      
+      
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap-touchspin@4.2.5/dist/jquery.bootstrap-touchspin.min.js"></script>
+    <script>
+        // 从URL获取参数的函数
+        function getURLParameter(name) {
+            name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');
+            var regex = new RegExp('[\\?&]' + name + '=([^&#]*)');
+            var results = regex.exec(location.search);
+            return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
+        }
+        
+        (function(){
+            var prop_defs=[{"id":"Panel2","props":{"id":"Panel2","label":"Panel2","label-visable":false,"footer":"footer","footer-visable":false,"layout-width":"12","text-align":"left","no-padding":false,"no-borders-content":false,"tools":"","tools-setup-menus":"[]","tag":""}},{"id":"Navigation1","props":{"id":"Navigation1","brand":"<img src=\"images/dghes.png\">在线证书验真系统","items":"[]","right-items":"[]","fixed-position":"top","display-style":"big","tag":""}},{"id":"Heading2","props":{"id":"Heading2","size":"h4","val":"","layout-width":"12","text-align":"center","tag":""}},{"id":"Heading1","props":{"id":"Heading1","size":"h5","val":"请校对证书上的信息是否与以下内容一致","layout-width":"12","text-align":"center","tag":""}},{"id":"DataCard1","props":{"id":"DataCard1","layout-width":"12","option-cols":"1","option-bordered":true,"columns":"[{\"title\":\"\",\"icon\":\"bars\",\"group\":true},{\"name\":\"cinvcode_code_rows\",\"title\":\"证书编号:<br> Certificate No.\"},{\"name\":\"cCusname2\",\"title\":\"证书单位: <br>Client.\"},{\"name\":\"cInvName\",\"title\":\"仪器名称:<br>Description.\"},{\"name\":\"cInvstd\",\"title\":\"型号规格:<br> Model/Type.\"},{\"name\":\"S_number\",\"title\":\"出厂编号:<br>Serial No.\"},{\"name\":\"M_number\",\"title\":\"管理编号:<br>Asset No.\"},{\"name\":\"Calibrator_date\",\"title\":\"校准日期:<br> Cal.Date.\"}]","data":"{}","tag":""}}];
+            
+            // 从URL获取参数
+            var certificateNo = getURLParameter('certificateNo');
+            var instrumentName = getURLParameter('instrumentName');
+            var modelSpec = getURLParameter('modelSpec');
+            var factoryNo = getURLParameter('factoryNo');
+            var managementNo = getURLParameter('managementNo');
+            var calibrationDate = getURLParameter('calibrationDate');
+            
+            // 如果URL中有参数，更新表格数据
+            if (certificateNo || instrumentName || modelSpec || factoryNo || managementNo || calibrationDate) {
+                // 等待表格渲染完成后再更新数据
+                setTimeout(function() {
+                    if (certificateNo) $("#DataCard1 .table tr:nth-child(2) td:nth-child(2)").text(certificateNo);
+                    if (instrumentName) $("#DataCard1 .table tr:nth-child(4) td:nth-child(2)").text(instrumentName);
+                    if (modelSpec) $("#DataCard1 .table tr:nth-child(5) td:nth-child(2)").text(modelSpec);
+                    if (factoryNo) $("#DataCard1 .table tr:nth-child(6) td:nth-child(2)").text(factoryNo);
+                    if (managementNo) $("#DataCard1 .table tr:nth-child(7) td:nth-child(2)").text(managementNo);
+                    if (calibrationDate) $("#DataCard1 .table tr:nth-child(8) td:nth-child(2)").text(calibrationDate);
+                }, 100);
+            }
+            
+            $.each(prop_defs,function(index,defs) { $("#"+defs.id).pole(defs.props); });
+            $pole.pageready("Certificatevalidationquery.pjs");
+        })();
+    </script><script type="text/javascript" async="false" src="Certificatevalidationquery.pjs"></script>
+
+    
+
+
+</body>
+</html>
